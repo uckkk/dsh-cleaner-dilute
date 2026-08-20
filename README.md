@@ -1,0 +1,11 @@
+# dsh-cleaner-dilute · 清洁剂稀释
+
+## 工具
+
+- `cleaner_dilute`：清洁剂稀释：按参数精确计算，返回明确建议。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-cleaner-dilute
+```
